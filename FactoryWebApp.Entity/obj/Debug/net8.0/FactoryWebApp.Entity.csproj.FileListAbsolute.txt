@@ -1,0 +1,12 @@
+/Users/yastikanovyandex.ru/Desktop/FactoryWebApp/FactoryWebApp.Entity/bin/Debug/net8.0/FactoryWebApp.Entity.deps.json
+/Users/yastikanovyandex.ru/Desktop/FactoryWebApp/FactoryWebApp.Entity/bin/Debug/net8.0/FactoryWebApp.Entity.dll
+/Users/yastikanovyandex.ru/Desktop/FactoryWebApp/FactoryWebApp.Entity/bin/Debug/net8.0/FactoryWebApp.Entity.pdb
+/Users/yastikanovyandex.ru/Desktop/FactoryWebApp/FactoryWebApp.Entity/obj/Debug/net8.0/FactoryWebApp.Entity.csproj.AssemblyReference.cache
+/Users/yastikanovyandex.ru/Desktop/FactoryWebApp/FactoryWebApp.Entity/obj/Debug/net8.0/FactoryWebApp.Entity.GeneratedMSBuildEditorConfig.editorconfig
+/Users/yastikanovyandex.ru/Desktop/FactoryWebApp/FactoryWebApp.Entity/obj/Debug/net8.0/FactoryWebApp.Entity.AssemblyInfoInputs.cache
+/Users/yastikanovyandex.ru/Desktop/FactoryWebApp/FactoryWebApp.Entity/obj/Debug/net8.0/FactoryWebApp.Entity.AssemblyInfo.cs
+/Users/yastikanovyandex.ru/Desktop/FactoryWebApp/FactoryWebApp.Entity/obj/Debug/net8.0/FactoryWebApp.Entity.csproj.CoreCompileInputs.cache
+/Users/yastikanovyandex.ru/Desktop/FactoryWebApp/FactoryWebApp.Entity/obj/Debug/net8.0/FactoryWebApp.Entity.dll
+/Users/yastikanovyandex.ru/Desktop/FactoryWebApp/FactoryWebApp.Entity/obj/Debug/net8.0/refint/FactoryWebApp.Entity.dll
+/Users/yastikanovyandex.ru/Desktop/FactoryWebApp/FactoryWebApp.Entity/obj/Debug/net8.0/FactoryWebApp.Entity.pdb
+/Users/yastikanovyandex.ru/Desktop/FactoryWebApp/FactoryWebApp.Entity/obj/Debug/net8.0/ref/FactoryWebApp.Entity.dll

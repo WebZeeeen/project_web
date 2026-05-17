@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "BOsIpbMjtf8wKmI18uwAKnFKJ7WzU+IwVhZR8mFqBbw=",
+  "Source": "FactoryWebApp.Api",
+  "BasePath": "_content/FactoryWebApp.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
